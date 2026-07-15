@@ -1,0 +1,27 @@
+body {
+  background-color: blueviolet;
+  display: flex;
+  justify-content: center;
+  height: 100vh;
+}
+
+.player {
+  background: ;
+  width: 320px;
+  padding: 25px;
+  border-radius: 20px;
+  text-align: center;
+}
+
+.player img {
+ width: 200px;
+ height: 200px;
+ border-radius: 15px;
+ display: block;
+ margin: 0 auto 20px;
+}
+
+audio {
+  width: 100%;
+  margin-top: 20px;
+}
